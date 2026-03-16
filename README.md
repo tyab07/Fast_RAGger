@@ -1,16 +1,56 @@
-# React + Vite
+# FAST-NUCES Student Chatbot (RAG System)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/) 
+[![MongoDB](https://img.shields.io/badge/MongoDB-4.4+-green.svg)](https://www.mongodb.com/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Currently, two official plugins are available:
+A **Retrieval-Augmented Generation (RAG) Chatbot** built for **FAST-NUCES students**, designed to provide instant, context-aware answers from academic resources and internal knowledge bases.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Contextual Q&A:** Provides answers based on university documents and knowledge bases.
+- **RAG Architecture:** Combines semantic search with a Large Language Model (LLM) for precise responses.
+- **Multilingual Support:** English and other languages relevant for students.
+- **Scalable Backend:** Python + MongoDB backend to handle large data and conversation logs.
+- **Rate-Limit Safe:** Implements retries and caching for API limitations.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🏗 Architecture Overview
+
+1. **Document Ingestion**  
+   Upload PDFs, text files, or FAQs for the bot to read and chunk them into smaller segments.
+
+2. **Vector Embeddings**  
+   Generate embeddings for each chunk using a high-performance embedding model and store in MongoDB for semantic search.
+
+3. **Semantic Search**  
+   Retrieve top relevant chunks for each query via cosine similarity, providing context for the LLM.
+
+4. **LLM Query & Response Generation**  
+   Send context + user query to the LLM (`nousresearch/hermes-3-llama-3.1-405b:free`) to generate an accurate response.
+
+5. **Frontend Integration (Optional)**  
+   Can be deployed as a web chat or other interface for student interaction.
+
+---
+
+## 💻 Tech Stack
+
+- **Backend:** Python 3.10+  
+- **Database:** MongoDB  
+- **LLM Provider:** OpenRouter / DeepSeek API  
+- **Vector Search:** FAISS / Chroma / MongoDB Atlas  
+- **Environment Management:** venv / pip  
+- **Other Libraries:** `langchain`, `pymongo`, `openai`, `python-dotenv`
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/yourusername/fast-nuces-rag-chatbot.git
+cd fast-nuces-rag-chatbot
