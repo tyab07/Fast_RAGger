@@ -40,3 +40,33 @@ Start the development server with:
 npm run dev
 ```
 The application will be available at `http://localhost:5173`.
+
+## Project Structure
+
+```text
+Fast_RAGger/
+├── public/          # Static assets
+├── src/             # Source code
+│   ├── components/  # Reusable UI components
+│   ├── firebase/    # Firebase configuration
+│   ├── App.jsx      # Main application component
+│   └── main.jsx     # Application entry point
+├── index.html       # Entry HTML file
+├── package.json     # Project dependencies and scripts
+└── vite.config.js   # Vite configuration
+```
+
+## Available Scripts
+
+- `npm run dev`: Starts the development server.
+- `npm run build`: Builds the application for production.
+- `npm run lint`: Runs ESLint to check for code quality issues.
+- `npm run preview`: Previews the production build locally.
+
+## Tech Stack
+
+- **React**: Frontend library.
+- **Vite**: Build tool and development server.
+- **Tailwind CSS**: Utility-first CSS framework.
+- **Firebase**: Backend and data storage.
+- **Lucide React**: Icon library.
