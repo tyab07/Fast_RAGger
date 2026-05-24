@@ -8,7 +8,7 @@ A modern, high-performance RAG (Retrieval-Augmented Generation) application buil
 - **Fast Development**: Powered by Vite for lightning-fast HMR and build times.
 - **Firebase Integration**: Leverages Firebase for backend services and data management.
 - **Lucide Icons**: Beautiful and consistent iconography.
-
+ 
 ## Getting Started
 
 Follow these instructions to get the project up and running on your local machine.
