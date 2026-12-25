@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="246" viewBox="0 0 1100 246">
+  <title>FAST_RAGger Web — Chat interface</title>
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.55" fill="#f0f6fc"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="246" rx="22" fill="#161b22"/>
+  <rect x="49" y="42" width="30" height="5" rx="2" fill="#ff6636"/>
+  <text x="95" y="52" fill="#c9d1d9" font-family="monospace" font-size="20" letter-spacing="2">CHAT INTERFACE</text>
+  <text x="45" y="139" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" letter-spacing="-3">FAST_RAGger Web<tspan fill="#ff6636">.</tspan></text>
+  <text x="49" y="201" fill="#c9d1d9" font-size="25" font-family="monospace" xml:space="preserve">React   /   Vite   /   Tailwind CSS</text>
+  <path fill="url(#dots)" d="M720 111H870V223H720Z M915 24H1052V127H915Z"/>
+  <g stroke="#c9d1d9" fill="none" opacity=".55">
+    <ellipse cx="895" cy="123" rx="205" ry="59" transform="rotate(-19 895 123)"/>
+    <ellipse cx="895" cy="123" rx="204" ry="58" transform="rotate(-13 895 123)"/>
+  </g>
+  <circle cx="895" cy="123" r="99" fill="#ff6636"/>
+  <path transform="translate(895 123)" d="M-55 -42H55V29H-8L-36 51V29H-55Z M-29 -16H28M-29 4H9" stroke="#191917" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" fill="none"/>
+</svg>
